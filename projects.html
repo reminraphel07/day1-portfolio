@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | Remin Rapheal</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+/* Background */
+
+body{
+background:linear-gradient(135deg,#0a0a0a,#111,#1a1a1a);
+color:white;
+text-align:center;
+}
+
+/* NAVBAR */
+
+nav{
+width:100%;
+background:linear-gradient(180deg,#000,#111,#000);
+padding:22px;
+box-shadow:0 6px 20px rgba(0,0,0,0.9);
+}
+
+nav a{
+color:#ddd;
+margin:0 25px;
+text-decoration:none;
+font-size:18px;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ff3b3b;
+}
+
+/* Header */
+
+header{
+background:linear-gradient(180deg,#000,#111,#000);
+padding:50px 20px;
+}
+
+header h1{
+font-size:40px;
+color:#ff3b3b;
+}
+
+header p{
+color:#ccc;
+margin-top:10px;
+}
+
+/* Projects layout */
+
+.projects{
+padding:60px 40px;
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+/* Project cards */
+
+.project{
+background:linear-gradient(180deg,#0d0d0d,#1a1a1a);
+padding:20px;
+width:320px;
+border-radius:12px;
+border:1px solid rgba(255,0,0,0.3);
+box-shadow:0 10px 25px rgba(0,0,0,0.8);
+transition:0.3s;
+}
+
+.project:hover{
+transform:translateY(-8px);
+box-shadow:0 15px 35px rgba(255,0,0,0.25);
+}
+
+/* Images */
+
+.project img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:8px;
+margin-bottom:15px;
+}
+
+/* Text */
+
+.project h3{
+color:#ff3b3b;
+margin-bottom:10px;
+}
+
+.project p{
+color:#ccc;
+line-height:1.6;
+}
+
+/* Home button */
+
+.home{
+display:inline-block;
+margin:40px;
+font-size:28px;
+background:#ff3b3b;
+color:white;
+width:55px;
+height:55px;
+line-height:55px;
+border-radius:50%;
+text-decoration:none;
+transition:0.3s;
+}
+
+.home:hover{
+background:#cc0000;
+transform:scale(1.1);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="projects.html">Projects</a>
+<a href="skills.html">Skills</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<header>
+<h1>My Projects</h1>
+<p>Projects by Remin Rapheal</p>
+</header>
+
+<div class="projects">
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc" alt="Motorbike accessories">
+<h3>Online Motorbike Accessories Store</h3>
+<p>
+An e-commerce website selling motorbike accessories like helmets, gloves, lights and repair tools.
+</p>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1601597111158-2fceff292cdc" alt="Fuel station">
+<h3>Online Fuel Station Finder</h3>
+<p>
+A web application that helps users find nearby fuel stations and order petrol or diesel.
+</p>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1504608524841-42fe6f032b4b" alt="Weather app">
+<h3>Weather App</h3>
+<p>
+A simple web application that shows weather and temperature for different cities.
+</p>
+</div>
+
+</div>
+
+<a class="home" href="index.html">🏠</a>
+
+</body>
+</html>
